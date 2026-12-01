@@ -17,7 +17,6 @@
 
   a { text-decoration: none; color: inherit; }
 
-  /* ================= Hero lobby ================= */
   #hall {
     min-height: 100vh;
     display: flex;
@@ -99,7 +98,6 @@
     letter-spacing: 0.05em;
   }
 
-  /* ================= Welcome section ================= */
   .welcome {
     max-width: 760px;
     margin: 0 auto;
@@ -134,8 +132,7 @@
     color: #e8eaed;
     font-size: 15px;
   }
-
-  /* ================= Toast ================= */
+ 
   #toast {
     position: fixed;
     left: 50%;
@@ -153,7 +150,6 @@
   }
   #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-  /* ================= Reaction test overlay ================= */
   #reaction {
     position: fixed;
     inset: 0;
@@ -254,7 +250,6 @@
 </head>
 <body>
 
-<!-- ================= Lobby ================= -->
 <section id="hall">
   <img class="banner" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XEqibVAVLonMLzxXoK0cB4y7nOc" alt="wzz logo">
 
@@ -322,7 +317,6 @@
   </div>
 </section>
 
-<!-- ================= Welcome ================= -->
 <main class="welcome">
   <h2>Welcome to My Portfolio</h2>
   <p>Hi, this is my personal website. It collects the projects, pictures and tools I have worked on during my course. Browse through the sections above to learn more about me and my work.</p>
@@ -334,7 +328,6 @@
   </ul>
 </main>
 
-<!-- ================= Reaction test ================= -->
 <section id="reaction">
   <div class="react-topbar">
     <button class="back-btn" id="btn-back">
@@ -358,7 +351,6 @@
 <div id="toast"></div>
 
 <script>
-/* ================= View routing ================= */
 const reactionView = document.getElementById('reaction');
 
 function showReaction(show) {
@@ -366,7 +358,6 @@ function showReaction(show) {
   if (show) resetReaction();
 }
 
-/* ================= Lobby buttons ================= */
 document.getElementById('btn-game').addEventListener('click', () => showReaction(true));
 
 const toast = document.getElementById('toast');
@@ -383,9 +374,6 @@ document.getElementById('btn-tool').addEventListener('click', () => showToast('T
 
 document.getElementById('btn-back').addEventListener('click', () => showReaction(false));
 
-/* ================= Reaction time test
-   Timing uses event.timeStamp on pointerdown, which shares the same
-   time origin as performance.now(), so no extra handler lag is added. */
 const zone = document.getElementById('react-zone');
 const bigText = document.getElementById('react-big');
 const subText = document.getElementById('react-sub');
