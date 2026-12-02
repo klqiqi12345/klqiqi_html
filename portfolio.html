@@ -17,7 +17,6 @@
 
   a { text-decoration: none; color: inherit; }
 
-  /* ================= Top nav ================= */
   nav {
     display: flex;
     align-items: center;
@@ -37,7 +36,6 @@
   nav a:hover { color: #e8eaed; }
   nav a.active { color: #fff; }
 
-  /* ================= Page container ================= */
   .page {
     max-width: 760px;
     margin: 0 auto;
@@ -103,7 +101,6 @@
   }
   .text-link:hover { color: #aecbfa; }
 
-  /* ================= Phone simulator ================= */
   .sim-toolbar {
     display: flex;
     align-items: center;
@@ -163,7 +160,6 @@
     aspect-ratio: 300 / 600;
   }
 
-  /* Side buttons: wide invisible hit area, slim visible strip */
   .side-btn {
     position: absolute;
     background: transparent;
@@ -212,7 +208,6 @@
     to { opacity: 1; transform: translateX(0); }
   }
 
-  /* Off / boot */
   .screen-off, .screen-boot {
     background: #000;
     align-items: center;
@@ -223,7 +218,6 @@
     height: auto;
   }
 
-  /* Lock */
   .screen-lock {
     background-size: cover;
     background-position: center;
@@ -237,7 +231,6 @@
   .lock-clock .date { margin-top: 6px; font-size: 15px; color: var(--muted); }
   .lock-hint { font-size: 13px; color: #fff; opacity: .85; }
 
-  /* Passcode */
   .screen-passcode {
     background-size: cover;
     background-position: center;
@@ -280,7 +273,6 @@
     75% { transform: translateX(10px); }
   }
 
-  /* Home */
   .screen-home {
     background-size: cover;
     background-position: center;
@@ -335,7 +327,6 @@
     cursor: pointer;
   }
 
-  /* App screens */
   .app-screen { padding: 18px 16px; }
   .app-head {
     display: flex; align-items: center; justify-content: space-between;
@@ -352,7 +343,6 @@
     background: #fff;
   }
 
-  /* Camera */
   .camera-view {
     position: relative;
     flex: 1;
@@ -376,7 +366,6 @@
     border: 4px solid #fff; background: transparent; cursor: pointer;
   }
 
-  /* Settings */
   .setting-row {
     display: flex; align-items: center; justify-content: space-between;
     padding: 16px 4px;
@@ -431,17 +420,15 @@
   <h1>My Portfolio</h1>
 
   <p class="intro">
-    This page shows the work I have completed during my course. Each project below
-    includes a screenshot, a short description, and the skills I learned while building it.
+    Hello ovo
   </p>
 
-  <!-- Personal Website -->
   <section class="project">
     <h2>Personal Website</h2>
-    <a href="https://example.com" target="_blank" rel="noopener">
-      <img src="https://picsum.photos/seed/portfolio1/640/360" alt="Screenshot of the personal website project">
+    <a href="https://i0.hdslb.com/bfs/face/c5830e1e0142e04c96be9c87d3aef2e1b5d47581.jpg" target="_blank" rel="noopener">
+      <img src="https://i0.hdslb.com/bfs/face/c5830e1e0142e04c96be9c87d3aef2e1b5d47581.jpg" alt="Screenshot of the personal website project">
     </a>
-    <figcaption>Click the image to open the linked page</figcaption>
+    <figcaption>Click</figcaption>
     <p>
       A multi-page personal website built with HTML and CSS. It includes a home page,
       an About page and this Portfolio page, with a shared navigation menu and a consistent
@@ -454,11 +441,10 @@
     </ul>
   </section>
 
-  <!-- Phone Simulator -->
   <section class="project">
-    <h2>Phone Simulator</h2>
+    <h2>Phone</h2>
     <p>
-      An interactive iPhone-style phone simulator built with HTML, CSS and JavaScript.
+      An phone simulator built with HTML, CSS and JavaScript.
       Press the power button to boot the phone, unlock it with the passcode, and open
       the built-in apps. The volume buttons control the simulator volume, and the
       fullscreen button adapts the phone to both desktop and mobile screens.
@@ -604,26 +590,24 @@
     </div>
   </section>
 
-  <!-- Links -->
   <section class="project">
     <h2>More Links</h2>
     <p>
       Return to the <a class="text-link" href="index.html">Home page</a>, or learn more
-      <a class="text-link" href="about.html">about me</a>. You can also add an
-      <a class="text-link" href="https://example.com" target="_blank" rel="noopener">external link</a>
-      to a reference or tutorial you used.
+      <a class="text-link" href="about.html">about me</a>. You can also click
+      <a class="text-link" href="https://github.com/klqiqi12345/klqiqi_html" target="_blank" rel="noopener">klqiqi</a>
+      to see my all work.
     </p>
   </section>
 </main>
 
 <script>
-/* ================= Configurable assets ================= */
 const CONFIG = {
   bootGif: "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/We0ebgn9Cofoe4xOGhMcABW2nYg",
   logo: "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KglibPwBpoxyZMx06UTcts4SnAg",
-  lockWall: "https://picsum.photos/seed/lockwall/300/600",
-  homeWall: "https://picsum.photos/seed/homewall/300/600",
-  cameraImg: "https://picsum.photos/seed/frontcam/300/600",
+  lockWall: "https://img.haowallpaper.com/cache_file/2026_10_19_file/19877798561796992.png",
+  homeWall: "https://img.haowallpaper.com/cache_file/2026_09_17_file/19695087870890880.png",
+  cameraImg: "https://cdn.pixabay.com/photo/2025/06/11/13/19/ai-generated-9654480_640.png",
   passcode: "6767789166"
 };
 
@@ -633,7 +617,6 @@ document.getElementById("camera-img").src = CONFIG.cameraImg;
 document.getElementById("sc-lock").style.backgroundImage = `url(${CONFIG.lockWall})`;
 document.getElementById("sc-home").style.backgroundImage = `url(${CONFIG.homeWall})`;
 
-/* ================= State ================= */
 const phone = document.getElementById("phone");
 const screens = {
   off: document.getElementById("sc-off"),
@@ -660,7 +643,6 @@ function showScreen(name) {
   screens[name].classList.add("active");
 }
 
-/* ================= Clock ================= */
 function pad(n) { return String(n).padStart(2, "0"); }
 function updateClock() {
   const now = new Date();
@@ -674,7 +656,6 @@ function updateClock() {
 updateClock();
 setInterval(updateClock, 1000);
 
-/* ================= Power / boot ================= */
 const powerBtn = document.getElementById("power");
 
 powerBtn.addEventListener("pointerdown", (e) => {
@@ -697,11 +678,11 @@ function startBoot() {
   bootTimers = [];
   booting = true;
   showScreen("off");
-  // Wait 1 second, then show the boot animation on a black background
+  
   bootTimers.push(setTimeout(() => {
     if (!booting) return;
     showScreen("boot");
-    // Boot animation duration, then go to lock screen
+   
     bootTimers.push(setTimeout(() => {
       if (!booting) return;
       booting = false;
@@ -711,7 +692,6 @@ function startBoot() {
   }, 1000));
 }
 
-/* ================= Lock -> Passcode ================= */
 let lockStartY = 0;
 const lockScreen = screens.lock;
 
@@ -733,7 +713,6 @@ lockScreen.addEventListener("touchend", e => {
   if (dy > 20) unlockPhone();
 }, { passive: true });
 
-/* ================= Passcode ================= */
 const padGrid = document.getElementById("pad");
 const dotsBox = document.getElementById("dots");
 const PASS = CONFIG.passcode;
@@ -783,7 +762,6 @@ function checkPass() {
 buildPad();
 renderDots();
 
-/* ================= Home apps ================= */
 document.querySelectorAll(".app").forEach(btn => {
   btn.addEventListener("click", () => openApp(btn.dataset.app));
 });
@@ -800,7 +778,6 @@ document.getElementById("home-bar").addEventListener("click", () => {
   if (powerState === "on") showScreen("home");
 });
 
-/* ================= Settings ================= */
 const themeToggle = document.getElementById("theme-toggle");
 themeToggle.addEventListener("click", () => {
   phone.classList.toggle("light");
@@ -814,7 +791,6 @@ document.getElementById("font-size").addEventListener("input", e => {
 document.getElementById("about-phone-link").addEventListener("click", () => showScreen("about"));
 document.getElementById("about-back").addEventListener("click", () => showScreen("settings"));
 
-/* ================= Volume ================= */
 const volSlider = document.getElementById("volume-slider");
 
 function beep() {
@@ -855,7 +831,6 @@ function pressAnim(el) {
   setTimeout(() => el.classList.remove("pressed"), 120);
 }
 
-/* ================= Fullscreen ================= */
 const fsBtn = document.getElementById("fs-btn");
 const simWrap = document.getElementById("sim-wrap");
 fsBtn.addEventListener("click", () => {
