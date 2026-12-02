@@ -222,5 +222,25 @@
   </section>
 </main>
 
+ <audio id="globalBGM" loop preload="auto">
+  <source src="https://dn721907.ca.archive.org/0/items/minecraft-2011-ost/Minecraft%20-%2006.%20Moog%20City.mp3" type="audio/mpeg">
+</audio>
+
+ <script>
+
+  const bgm = document.getElementById('globalBGM');
+    let bgmStarted = false;
+    document.addEventListener('click', function startBGM() {
+     if (bgmStarted) return;
+     bgm.play().then(() => {
+      bgmStarted = true;
+      document.removeEventListener('click', startBGM);
+     }).catch(err => {
+      console.log("BGM play blocked:", err);
+     });
+    }, { passive: true });
+
+ </script>
+
 </body>
 </html>
