@@ -602,6 +602,10 @@
   </section>
 </main>
 
+  <audio id="globalBGM" loop preload="auto">
+  <source src="https://dn721907.ca.archive.org/0/items/minecraft-2011-ost/Minecraft%20-%2018.%20Sweden.mp3" type="audio/mpeg">
+</audio>
+
 <script>
 const CONFIG = {
   bootGif: "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/We0ebgn9Cofoe4xOGhMcABW2nYg",
@@ -844,6 +848,19 @@ fsBtn.addEventListener("click", () => {
 document.addEventListener("fullscreenchange", () => {
   fsBtn.textContent = document.fullscreenElement ? "Exit Fullscreen" : "Fullscreen";
 });
+
+     const bgm = document.getElementById('globalBGM');
+    let bgmStarted = false;
+    document.addEventListener('click', function startBGM() {
+     if (bgmStarted) return;
+     bgm.play().then(() => {
+      bgmStarted = true;
+      document.removeEventListener('click', startBGM);
+     }).catch(err => {
+      console.log("BGM play blocked:", err);
+     });
+    }, { passive: true });
+ 
 </script>
 </body>
 </html>
