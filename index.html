@@ -355,8 +355,9 @@
 
  <audio id="globalBGM" loop preload="auto">
   <source src="https://dn801302.us.archive.org/0/items/minecraft-2011-ost/Minecraft%20-%2007.%20Haggstrom.mp3" type="audio/mpeg">
-  
-   <script>
+</audio>
+
+<script>
    
 const reactionView = document.getElementById('reaction');
 
@@ -479,12 +480,12 @@ zone.addEventListener('pointerdown', (e) => {
     document.addEventListener('click', function startBGM() {
      if (bgmStarted) return;
      bgm.play().then(() => {
-      bgmStarted =true;
-      document.removeEventListener('click, starttBGM);
-                                   }).catch(err => {
-      console.log("BGM play bllocked:", err);
+      bgmStarted = true;
+      document.removeEventListener('click', startBGM);
+     }).catch(err => {
+      console.log("BGM play blocked:", err);
      });
-    }, {passive: true });
+    }, { passive: true });
 
 </script>
 </body>
